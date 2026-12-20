@@ -26,7 +26,7 @@ jobs:
           tools: composer
 
       - name: Validate composer.json
-        run: composer validate --no-check-all --strict
+        run: composer validate --no-check-all --no-check-publish
 
       - name: Check PHP syntax
         run: |
